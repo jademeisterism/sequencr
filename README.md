@@ -1,0 +1,1 @@
+this is an app that uses collaborative filtering to recommend the user's next credit card
